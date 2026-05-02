@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "category": "Puzzle",
+    "iframeUrl": "https://play2048.co/",
+    "thumbnail": "https://images.unsplash.com/photo-1614332287897-cdc485fa562d?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "tetris-cube",
+    "title": "Tetris Cube",
+    "description": "Classic block-fitting puzzle game.",
+    "category": "Classic",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "snake",
+    "title": "Classic Snake",
+    "description": "Eat the apples and grow as long as possible.",
+    "category": "Classic",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "dino-run",
+    "title": "Dino Run",
+    "description": "Jump over obstacles as the pixelated t-rex.",
+    "category": "Arcade",
+    "iframeUrl": "https://chromedino.com/",
+    "thumbnail": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "pong",
+    "title": "Retro Pong",
+    "description": "The original table tennis simulator.",
+    "category": "Arcade",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1551103782-8ab07afd45c1?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "minesweeper",
+    "title": "Minesweeper",
+    "description": "Clear the grid without hitting any mines.",
+    "category": "Puzzle",
+    "iframeUrl": "https://minesweeperapi.com/",
+    "thumbnail": "https://images.unsplash.com/photo-1580234811497-9df7fd2f357e?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "flappy-bird",
+    "title": "Flappy Hero",
+    "description": "Flap your wings and avoid the pipes in this addictive arcade classic.",
+    "category": "Arcade",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "pacman",
+    "title": "Retro Pacman",
+    "description": "Chomp pellets and avoid ghosts in the original maze runner.",
+    "category": "Arcade",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1579309401359-d39e51b7e678?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "sudoku",
+    "title": "Daily Sudoku",
+    "description": "Classic logic-based number-placement puzzle.",
+    "category": "Puzzle",
+    "iframeUrl": "https://sudoku.com/",
+    "thumbnail": "https://images.unsplash.com/photo-1509228468518-180dd4864904?q=80&w=400&h=300&auto=format&fit=crop"
+  }
+]
